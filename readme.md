@@ -88,10 +88,10 @@ I focus on crafting intelligent, ethical, and user-driven systems that combine *
   <a href="https://github.com/tulsidubey" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-000000.svg?&style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/yourhandle" target="_blank">
+  <a href="https://www.instagram.com/tulsi__22__/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="mailto:tulsidubey@email.com">
+  <a href="mailto:dubeytulsi3@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
